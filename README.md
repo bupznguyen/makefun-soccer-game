@@ -1,6 +1,6 @@
-[![Make the best soccer game](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/c/best-soccer-game-20261207-1600)
-[![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/bupznguyen/makefun-soccer-game/rank.svg)](https://make.fun/c/best-soccer-game-20261207-1600)
-[![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/bupznguyen/makefun-soccer-game/reward.svg)](https://make.fun/c/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/bupznguyen/makefun-soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/bupznguyen/makefun-soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 # Sunny Strikers — a bright little soccer game
 
@@ -11,7 +11,7 @@ passing, pressing, shooting and sprint stamina, a goalkeeper that dives, a
 cheering crowd, goal celebrations with confetti, and a match that ends —
 two minutes, or first to three goals — with a full-time screen and restart.
 
-Bounty: [Make the best soccer game on make.fun](https://make.fun/c/best-soccer-game-20261207-1600)
+Bounty: [Make the best soccer game on make.fun](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 ## How to run
 
